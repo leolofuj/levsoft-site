@@ -108,3 +108,10 @@ h2 { margin: 0; font-size: clamp(1.25rem, 2.4vw, 1.65rem); line-height: 1.15; }
   font-weight: 650;
 }
 .store-link:hover { background: #193744; }
+.review-note, .delivery-note { margin-block: 1rem; }
+.download-notice, #combo { margin-top: 1.1rem; }
+.download-notice p, #combo p { margin-top: .65rem; }
+.launch-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.2rem; align-items: center; }
+.launch-actions .store-link { margin-top: 0; }
+.buy-button { font: inherit; padding: .65rem .9rem; border: 1px solid #637c8a; border-radius: .45rem; color: #c1cdd7; background: transparent; }
+.installer-version { margin-top: .5rem; font-size: .875rem; }
