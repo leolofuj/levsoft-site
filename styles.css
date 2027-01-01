@@ -115,3 +115,5 @@ h2 { margin: 0; font-size: clamp(1.25rem, 2.4vw, 1.65rem); line-height: 1.15; }
 .launch-actions .store-link { margin-top: 0; }
 .buy-button { font: inherit; padding: .65rem .9rem; border: 1px solid #637c8a; border-radius: .45rem; color: #c1cdd7; background: transparent; }
 .installer-version { margin-top: .5rem; font-size: .875rem; }
+
+.product-heading h3 { margin: 0; }
